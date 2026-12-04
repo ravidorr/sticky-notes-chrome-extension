@@ -13,6 +13,8 @@ bump is listed under the next version bump after it.
 
 ## [Unreleased]
 
+## [1.20.34] - 2026-12-04
+
 ### Security
 
 - Cleared the open Dependabot alerts in dev dependencies: `npm audit fix` updates `terser`, `ws` and
