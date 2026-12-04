@@ -137,6 +137,17 @@
     },
     "serve": {
       "compression": "^1.8.2"
+    },
+    "archiver": {
+      "archiver-utils": {
+        "glob": "^14.0.6"
+      },
+      "readdir-glob": {
+        "minimatch": "^11.0.10"
+      }
+    },
+    "htmlhint": {
+      "glob": "^14.0.6"
     }
   }
 }
