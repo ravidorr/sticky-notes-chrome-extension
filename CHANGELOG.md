@@ -13,6 +13,12 @@ bump is listed under the next version bump after it.
 
 ## [Unreleased]
 
+### Security
+
+- Cleared the open Dependabot alerts in the `mcp-server` and `functions` lockfiles with `npm audit fix` (in-range
+  updates only, no manifest changes): `cross-spawn` 7.0.6 to 7.1.2, `websocket-driver` to 0.8.3 and
+  `fast-xml-parser` to 5.12.1. `npm audit` reports 0 vulnerabilities in both packages.
+
 ## [1.20.34] - 2026-12-04
 
 ### Security
