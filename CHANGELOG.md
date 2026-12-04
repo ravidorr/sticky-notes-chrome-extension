@@ -13,6 +13,15 @@ bump is listed under the next version bump after it.
 
 ## [Unreleased]
 
+## [1.20.34] - 2026-12-04
+
+### Security
+
+- Cleared the open Dependabot alerts in dev dependencies: `npm audit fix` updates `terser`, `ws` and
+  `websocket-driver`, and `overrides` pin patched `minimatch` and `glob` for `archiver` and `htmlhint`
+  (`archiver` 8 is not used because it drops the default export and still pulls a vulnerable `readdir-glob`).
+  `npm audit` reports 0 vulnerabilities.
+
 ## [1.20.33] - 2026-11-04
 
 ### Fixed
