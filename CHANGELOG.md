@@ -15,6 +15,10 @@ bump is listed under the next version bump after it.
 
 ### Security
 
+## [1.20.35] - 2026-12-13
+
+### Security
+
 - Cleared the open Dependabot alert for `glob` (GHSA-c6wh-w8c3-cv3g, flagged on the `glob` 7.2.3 that Jest 29 pulled
   in): upgraded Jest, `jest-environment-jsdom` and `@jest/globals` to 30, and added `overrides` for `glob`
   (`^14.0.7`) and for `minimatch` under `test-exclude` (`^11.0.10`). The jsdom 26 that comes with Jest 30 cannot delete
