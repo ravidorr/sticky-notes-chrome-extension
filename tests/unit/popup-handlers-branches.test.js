@@ -9,11 +9,11 @@ const mockTranslate = jest.fn((key) => key);
 const mockGenerate = jest.fn();
 const mockDownloadReport = jest.fn();
 
-jest.unstable_mockModule('../src/shared/i18n.js', () => ({
+jest.unstable_mockModule('../../src/shared/i18n.js', () => ({
   t: mockTranslate
 }));
 
-jest.unstable_mockModule('../src/shared/reportGenerator.js', () => ({
+jest.unstable_mockModule('../../src/shared/reportGenerator.js', () => ({
   ReportGenerator: class {
     constructor(options) {
       this.options = options;

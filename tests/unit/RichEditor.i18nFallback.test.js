@@ -5,7 +5,7 @@
 
 import { jest, describe, it, expect, beforeEach } from '@jest/globals';
 
-jest.unstable_mockModule('../src/shared/i18n.js', () => ({
+jest.unstable_mockModule('../../src/shared/i18n.js', () => ({
   t: jest.fn(() => ''),
   getUILanguage: jest.fn(() => 'en')
 }));

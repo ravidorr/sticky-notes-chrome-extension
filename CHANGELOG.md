@@ -15,6 +15,16 @@ bump is listed under the next version bump after it.
 
 ### Security
 
+## [1.20.35] - 2026-12-13
+
+### Security
+
+- Cleared the open Dependabot alert for `glob` (GHSA-c6wh-w8c3-cv3g, flagged on the `glob` 7.2.3 that Jest 29 pulled
+  in): upgraded Jest, `jest-environment-jsdom` and `@jest/globals` to 30, and added `overrides` for `glob`
+  (`^14.0.7`) and for `minimatch` under `test-exclude` (`^11.0.10`). The jsdom 26 that comes with Jest 30 cannot delete
+  `window` or `document`, so the tests for the missing-DOM guards in `site/js` moved to `site-no-dom.test.js`, which
+  runs in the node environment, and the mocks in eight test files now use correct `../../src` paths. `npm audit`
+  reports 0 vulnerabilities.
 - Cleared the open Dependabot alerts in the `mcp-server` and `functions` lockfiles with `npm audit fix` (in-range
   updates only, no manifest changes): `cross-spawn` 7.0.6 to 7.1.2, `websocket-driver` to 0.8.3 and
   `fast-xml-parser` to 5.12.1. `npm audit` reports 0 vulnerabilities in both packages.

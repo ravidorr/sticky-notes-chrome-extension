@@ -55,14 +55,14 @@ const mockHandlers = {
 
 let handlerDeps = null;
 
-jest.unstable_mockModule('../src/popup/handlers.js', () => ({
+jest.unstable_mockModule('../../src/popup/handlers.js', () => ({
   createPopupHandlers: jest.fn((deps) => {
     handlerDeps = deps;
     return mockHandlers;
   })
 }));
 
-jest.unstable_mockModule('../src/shared/i18n.js', () => ({
+jest.unstable_mockModule('../../src/shared/i18n.js', () => ({
   t: mockTranslate,
   initializeI18n: jest.fn()
 }));

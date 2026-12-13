@@ -3633,15 +3633,5 @@ describe('site/js/dashboard.js', () => {
             expect(onAuthStateChanged).toHaveBeenCalledWith(auth, expect.any(Function));
         });
 
-        it('should skip auto-init when document is undefined', async () => {
-            const original = Object.getOwnPropertyDescriptor(globalThis, 'document');
-            Object.defineProperty(globalThis, 'document', { value: undefined, configurable: true, writable: true });
-
-            try {
-                await expect(import('../../site/js/dashboard.js?nodocument')).resolves.toBeDefined();
-            } finally {
-                Object.defineProperty(globalThis, 'document', original);
-            }
-        });
     });
 });
