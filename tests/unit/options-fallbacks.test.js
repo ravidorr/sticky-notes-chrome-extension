@@ -10,12 +10,12 @@ const mockGetPreferences = jest.fn();
 const mockSetPreferences = jest.fn();
 const mockResetPreferences = jest.fn();
 
-jest.unstable_mockModule('../src/shared/i18n.js', () => ({
+jest.unstable_mockModule('../../src/shared/i18n.js', () => ({
   t: mockTranslate,
   initializeI18n: jest.fn()
 }));
 
-jest.unstable_mockModule('../src/shared/preferences.js', () => ({
+jest.unstable_mockModule('../../src/shared/preferences.js', () => ({
   getPreferences: mockGetPreferences,
   setPreferences: mockSetPreferences,
   resetPreferences: mockResetPreferences,

@@ -4,7 +4,7 @@
 
 import { jest, describe, it, expect, beforeEach, afterEach } from '@jest/globals';
 
-jest.unstable_mockModule('../src/shared/i18n.js', () => ({
+jest.unstable_mockModule('../../src/shared/i18n.js', () => ({
   t: jest.fn(() => '')
 }));
 

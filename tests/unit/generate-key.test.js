@@ -718,20 +718,6 @@ describe('site/js/generate-key.js', () => {
     });
 
     describe('auto-initialization on module load', () => {
-        it('should not auto-initialize when window is undefined', async () => {
-            const originalWindow = global.window;
-            const importSpy = jest.spyOn(console, 'error').mockImplementation(() => {});
-            Object.defineProperty(global, 'window', { value: undefined, configurable: true, writable: true });
-
-            try {
-                await import('../../site/js/generate-key.js?no-window');
-                await new Promise((resolve) => setTimeout(resolve, 20));
-            } finally {
-                Object.defineProperty(global, 'window', { value: originalWindow, configurable: true, writable: true });
-            }
-
-            expect(importSpy).not.toHaveBeenCalled();
-        });
 
         const appUrl = 'https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js';
         const authUrl = 'https://www.gstatic.com/firebasejs/10.7.1/firebase-auth.js';

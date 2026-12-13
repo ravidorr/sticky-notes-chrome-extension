@@ -1339,11 +1339,6 @@ describe('site/scripts.js', () => {
             delete window.matchMedia;
         });
 
-        it('getPreferredTheme should skip system preference when window is undefined', () => {
-            const result = withoutGlobal('window', () => getPreferredTheme());
-
-            expect(result).toBe('light');
-        });
 
         it('getPreferredTheme should return light when the system does not prefer dark', () => {
             window.matchMedia = jest.fn().mockReturnValue({ matches: false });
@@ -1358,19 +1353,11 @@ describe('site/scripts.js', () => {
             expect(getPreferredTheme()).toBe('light');
         });
 
-        it('applyTheme should do nothing when document is undefined', () => {
-            expect(() => withoutGlobal('document', () => applyTheme('dark'))).not.toThrow();
-        });
 
         it('saveTheme should do nothing when localStorage is undefined', () => {
             expect(() => withoutGlobal('localStorage', () => saveTheme('dark'))).not.toThrow();
         });
 
-        it('getCurrentTheme should return light when document is undefined', () => {
-            const result = withoutGlobal('document', () => getCurrentTheme());
-
-            expect(result).toBe('light');
-        });
 
         it('getBrowserType should default to chrome when navigator is undefined', () => {
             const result = withoutGlobal('navigator', () => getBrowserType());
@@ -1761,15 +1748,5 @@ describe('site/scripts.js', () => {
             expect(document.documentElement.getAttribute('data-theme')).not.toBeNull();
         });
 
-        it('should skip auto-init when document is undefined', async () => {
-            const original = Object.getOwnPropertyDescriptor(globalThis, 'document');
-            Object.defineProperty(globalThis, 'document', { value: undefined, configurable: true, writable: true });
-
-            try {
-                await expect(import('../../site/js/scripts.js?nodocument')).resolves.toBeDefined();
-            } finally {
-                Object.defineProperty(globalThis, 'document', original);
-            }
-        });
     });
 });

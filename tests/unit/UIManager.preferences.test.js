@@ -6,7 +6,7 @@ import { jest, describe, it, expect, beforeEach } from '@jest/globals';
 
 const mockGetPreferences = jest.fn();
 
-jest.unstable_mockModule('../src/shared/preferences.js', () => ({
+jest.unstable_mockModule('../../src/shared/preferences.js', () => ({
   getPreferences: mockGetPreferences,
   getFontSizeValue: jest.fn((size) => (size === 'large' ? 16 : 14))
 }));

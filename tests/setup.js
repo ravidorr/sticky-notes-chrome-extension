@@ -170,46 +170,49 @@ global.matchMedia = jest.fn().mockImplementation(query => ({
 global.requestAnimationFrame = jest.fn(cb => setTimeout(cb, 0));
 global.cancelAnimationFrame = jest.fn(id => clearTimeout(id));
 
-// Mock document.execCommand (deprecated but still used)
-document.execCommand = jest.fn(() => true);
+// DOM mocks only apply to the jsdom environment (a few tests run in node)
+if (typeof document !== 'undefined') {
+  // Mock document.execCommand (deprecated but still used)
+  document.execCommand = jest.fn(() => true);
 
-// Mock navigator.clipboard
-Object.defineProperty(navigator, 'clipboard', {
-  value: {
-    writeText: jest.fn(() => Promise.resolve()),
-    readText: jest.fn(() => Promise.resolve('')),
-    write: jest.fn(() => Promise.resolve()),
-    read: jest.fn(() => Promise.resolve([]))
-  },
-  writable: true
-});
+  // Mock navigator.clipboard
+  Object.defineProperty(navigator, 'clipboard', {
+    value: {
+      writeText: jest.fn(() => Promise.resolve()),
+      readText: jest.fn(() => Promise.resolve('')),
+      write: jest.fn(() => Promise.resolve()),
+      read: jest.fn(() => Promise.resolve([]))
+    },
+    writable: true
+  });
 
-// Mock window.getSelection
-window.getSelection = jest.fn(() => ({
-  rangeCount: 0,
-  getRangeAt: jest.fn(),
-  removeAllRanges: jest.fn(),
-  addRange: jest.fn(),
-  toString: jest.fn(() => '')
-}));
+  // Mock window.getSelection
+  window.getSelection = jest.fn(() => ({
+    rangeCount: 0,
+    getRangeAt: jest.fn(),
+    removeAllRanges: jest.fn(),
+    addRange: jest.fn(),
+    toString: jest.fn(() => '')
+  }));
 
-// Mock scrollTo
-window.scrollTo = jest.fn();
-Element.prototype.scrollTo = jest.fn();
-Element.prototype.scrollIntoView = jest.fn();
+  // Mock scrollTo
+  window.scrollTo = jest.fn();
+  Element.prototype.scrollTo = jest.fn();
+  Element.prototype.scrollIntoView = jest.fn();
 
-// Mock getBoundingClientRect
-Element.prototype.getBoundingClientRect = jest.fn(() => ({
-  top: 0,
-  left: 0,
-  bottom: 100,
-  right: 100,
-  width: 100,
-  height: 100,
-  x: 0,
-  y: 0,
-  toJSON: () => {}
-}));
+  // Mock getBoundingClientRect
+  Element.prototype.getBoundingClientRect = jest.fn(() => ({
+    top: 0,
+    left: 0,
+    bottom: 100,
+    right: 100,
+    width: 100,
+    height: 100,
+    x: 0,
+    y: 0,
+    toJSON: () => {}
+  }));
+}
 
 // Mock CSS.escape (not available in JSDOM)
 global.CSS = {

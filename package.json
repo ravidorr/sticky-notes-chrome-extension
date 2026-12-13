@@ -61,7 +61,7 @@
   "devDependencies": {
     "@axe-core/playwright": "^4.11.0",
     "@eslint/js": "^9.39.2",
-    "@jest/globals": "^29.7.0",
+    "@jest/globals": "^30.5.2",
     "@playwright/test": "^1.52.0",
     "archiver": "^7.0.1",
     "clean-css": "^5.3.3",
@@ -71,9 +71,9 @@
     "globals": "^17.0.0",
     "htmlhint": "^1.8.0",
     "husky": "^9.1.7",
-    "jest": "^29.7.0",
+    "jest": "^30.5.2",
     "jest-axe": "^10.0.0",
-    "jest-environment-jsdom": "^29.7.0",
+    "jest-environment-jsdom": "^30.5.2",
     "lint-staged": "^16.2.7",
     "markdownlint-cli2": "^0.24.0",
     "markdownlint-rule-search-replace": "^1.2.0",
@@ -148,6 +148,10 @@
     },
     "htmlhint": {
       "glob": "^14.0.6"
+    },
+    "glob": "^14.0.7",
+    "test-exclude": {
+      "minimatch": "^11.0.10"
     }
   }
 }
