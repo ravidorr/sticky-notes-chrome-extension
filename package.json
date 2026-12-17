@@ -82,7 +82,7 @@
     "stylelint": "^16.26.1",
     "stylelint-config-standard": "^39.0.1",
     "terser": "^5.46.0",
-    "vite": "^6.0.0 || ^7.0.0"
+    "vite": "^7.3.8"
   },
   "dependencies": {
     "dompurify": "^3.4.17",
