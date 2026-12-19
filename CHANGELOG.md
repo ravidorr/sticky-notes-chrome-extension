@@ -15,6 +15,12 @@ bump is listed under the next version bump after it.
 
 ### Security
 
+## [1.20.36] - 2026-12-19
+
+### Security
+
+- Bumped `vite` from 7.3.7 to 7.3.8 (Dependabot) and raised the dev dependency range to `^7.3.8`.
+
 ## [1.20.35] - 2026-12-13
 
 ### Security
