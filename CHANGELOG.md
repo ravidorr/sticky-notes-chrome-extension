@@ -20,6 +20,7 @@ bump is listed under the next version bump after it.
 ### Security
 
 - Bumped `vite` from 7.3.7 to 7.3.8 (Dependabot) and raised the dev dependency range to `^7.3.8`.
+  The version is now 1.20.36 in `package.json`, `package-lock.json` and `SECURITY.md`.
 
 ## [1.20.35] - 2026-12-13
 
