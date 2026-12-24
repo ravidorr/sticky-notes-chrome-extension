@@ -13,7 +13,13 @@ bump is listed under the next version bump after it.
 
 ## [Unreleased]
 
+## [1.20.37] - 2026-12-24
+
 ### Security
+
+- Fixed the `parse5` advisory (GHSA-wp8c-jm64-5g84) with an `overrides` entry for `^8.1.1`, and updated
+  `postcss-selector-parser` to 7.2.1 (GHSA-67xj-gfww-g738). Both are dev dependencies.
+  The version is now 1.20.37 in `package.json`, `package-lock.json` and `SECURITY.md`.
 
 ## [1.20.36] - 2026-12-19
 
