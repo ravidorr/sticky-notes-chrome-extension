@@ -4,7 +4,7 @@
     "url": "https://github.com/sponsors/ravidorr"
   },
   "name": "sticky-notes-chrome-extension",
-  "version": "1.20.36",
+  "version": "1.20.37",
   "description": "Element-anchored sticky notes for annotating any website",
   "type": "module",
   "scripts": {
@@ -150,6 +150,7 @@
       "glob": "^14.0.6"
     },
     "glob": "^14.0.7",
+    "parse5": "^8.1.1",
     "test-exclude": {
       "minimatch": "^11.0.10"
     }
