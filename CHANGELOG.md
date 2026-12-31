@@ -13,6 +13,18 @@ bump is listed under the next version bump after it.
 
 ## [Unreleased]
 
+## [1.20.39] - 2026-12-31
+
+### Security
+
+- Fixed Dependabot alerts #117 to #121 and #123: `glob` 15.0.20, `js-yaml` 4.3.3 and `ws` 8.23.4. All are dev
+  dependencies. The version is now 1.20.39 in `package.json`, `package-lock.json` and `SECURITY.md`.
+
+### Changed
+
+- `lint:html` and the pre-commit hook run `scripts/lint-html.mjs`, which calls the HTMLHint library. The
+  `htmlhint` command needs `globStream`, which the fixed `glob` versions do not have.
+
 ## [1.20.38] - 2026-12-31
 
 ### Security
