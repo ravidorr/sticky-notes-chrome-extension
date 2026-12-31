@@ -13,6 +13,13 @@ bump is listed under the next version bump after it.
 
 ## [Unreleased]
 
+## [1.20.38] - 2026-12-31
+
+### Security
+
+- Updated every `minimatch` 11.x copy to 11.0.31 to fix Dependabot alert #116. It is a dev dependency.
+  The version is now 1.20.38 in `package.json`, `package-lock.json` and `SECURITY.md`.
+
 ## [1.20.37] - 2026-12-24
 
 ### Security
